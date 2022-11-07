@@ -1,3 +1,9 @@
 # 퍼팅은 즐겁다: 퍼즐
 
-### [Team Ground Rule](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Team-Ground-Rule)
+- ## Member
+|K002|K043|K052|K059|K060|
+|:--:|:--:|:--:|:--:|:--:|
+|김근성|장주원|주재완|홍상호|황유란|
+
+- ## Rule
+   - ### [Team Ground Rule](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Team-Ground-Rule)
