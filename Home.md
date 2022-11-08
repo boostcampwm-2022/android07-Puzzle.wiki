@@ -8,3 +8,6 @@
 - ## Rule
    - ### [Conventions](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Conventions)
    - ### [Team Ground Rule](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Team-Ground-Rule)
+
+- ## Daily Scrum
+   - ### [Daily Scrum](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Daily-Scrum)
