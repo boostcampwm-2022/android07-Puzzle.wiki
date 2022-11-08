@@ -1,5 +1,5 @@
 <details>
-<summary>2022/11/08</summary>
+<summary><h1>2022/11/08</summary>
 <div markdown="1">
 
 - [기능적 요구사항 명세 작성](https://docs.google.com/spreadsheets/d/1BXd6-6DEcr9Y2j6JVQM8K2Y73hd_DItNaj21ODuhcqw/edit#gid=0)
