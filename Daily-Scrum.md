@@ -69,6 +69,23 @@
 </div>
 </details>
 
+<details>
+<summary>2022/11/11</summary>
+
+- 스크럼 내용
+  - [기획&설계 공유 문서 점검](https://spark-tomato-1b2.notion.site/bdd3b6bb10d84a039199a7a519033c14) 
+  - [간트 차트 점검](https://docs.google.com/spreadsheets/d/1BXd6-6DEcr9Y2j6JVQM8K2Y73hd_DItNaj21ODuhcqw/edit#gid=1782495488)
+  - 마이 페이지 화면 회의
+  - 대표 색상 어떤 걸로 할것인지
+
+- 오늘 할 일
+   - 기획&설계 공유
+   - 멘토님 만남
+   - 멘토님 피드백 바탕으로 추가 회의
+
+</div>
+</details>
+
 </div>
 </details>
 
