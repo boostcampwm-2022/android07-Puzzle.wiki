@@ -10,3 +10,4 @@
    - ### 🤝 [Team Ground Rule](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%F0%9F%A4%9DTeam-Ground-Rule)
 
 - ## 🗓️ [Daily Scrum](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Daily-Scrum)
+- ## [기획서](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EA%B8%B0%ED%9A%8D)
