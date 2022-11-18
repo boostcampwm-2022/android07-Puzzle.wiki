@@ -208,6 +208,16 @@
 </div>
 </details>
 
+<details>
+<summary>2022/11/18-데모</summary>
+
+https://user-images.githubusercontent.com/76468787/202676488-1418dc6a-9e53-449b-b926-3c7a40a3c6e9.mp4
+
+[Puzzle.pptx](https://github.com/boostcampwm-2022/android07-Puzzle/files/10040304/Puzzle.pptx)
+
+</div>
+</details>
+
 </div>
 </details>
 
