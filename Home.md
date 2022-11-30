@@ -11,4 +11,4 @@
 
 - ## 🗓️ [Daily Scrum](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Daily-Scrum)
 - ## ⛳️ [기획서](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EA%B8%B0%ED%9A%8D)
-- ## 🗣 [기술조사] (https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EA%B8%B0%EC%88%A0-%EC%A1%B0%EC%82%AC)
+- ## 🗣 [기술조사](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EA%B8%B0%EC%88%A0-%EC%A1%B0%EC%82%AC)
