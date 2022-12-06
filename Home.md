@@ -1,14 +1,11 @@
+<p align="center"><img width="700" alt="그래픽 이미지" src="https://user-images.githubusercontent.com/72340294/205431522-1480017b-5fd3-450b-9820-4a750bfb4b4e.png"/></p>
+
 # 퍼팅은 즐겁다: 퍼즐
+**"퍼팅은 즐겁다: 퍼즐"** 앱의 위키입니다
+
+오른쪽 사이드바를 통해 탐색할 수 있습니다.
 
 - ## 🦆 Member
 |K002|K043|K052|K059|K060|
 |:--:|:--:|:--:|:--:|:--:|
 |김근성|장주원|주재완|홍상호|황유란|
-
-- ## 🤙 Rule
-   - ### ✋ [Conventions](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Conventions)
-   - ### 🤝 [Team Ground Rule](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%F0%9F%A4%9DTeam-Ground-Rule)
-
-- ## 🗓️ [Daily Scrum](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/Daily-Scrum)
-- ## ⛳️ [기획서](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EA%B8%B0%ED%9A%8D)
-- ## 🗣 [기술조사](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EA%B8%B0%EC%88%A0-%EC%A1%B0%EC%82%AC)
