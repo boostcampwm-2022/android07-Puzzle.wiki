@@ -16,7 +16,7 @@
 <h2>Tech</h2>
 <details>
   <summary>
-     🛠 기술 조
+     🛠 기술 조사
   </summary>
 </details>
 <h2>Scrum</h2>
