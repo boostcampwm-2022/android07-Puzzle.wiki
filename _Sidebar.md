@@ -27,28 +27,8 @@
     <li>Paging</li>
 </details>
 <h2>Scrum</h2>
-<details>
-  <summary>
-    <a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">🔥 스프린트 회의록</a>
-  </summary>
-  <ul>
-   <li>1주차</li>
-   <li>2주차</li>
-   <li>3주차</li>
-   <li>4주차</li>
-   <li>5주차</li>
-  </ul>
-</details>
-<details>
-  <summary>
-    <a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">📚 주간 스크럼 기록</a>
-  </summary>
-  <ul>
-<li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D#20221108">1주차</a></li>
-   <li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D#20221115">2주차</a></li>
-   <li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D#20221122">3주차</a></li>
-   <li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D#20221129">4주차</a></li>
-   <li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D#20221206">5주차</a></li>
-  </ul>
-</details>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D">🔥 스프린트 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">📚 주간 스크럼 기록</a></li>
+</ul>
 
