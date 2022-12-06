@@ -14,13 +14,11 @@
 </ul>
 
 <h2>Tech</h2>
-<ul>
 <details>
   <summary>
      🛠 기술 조사
   </summary>
 </details>
-</ul>
 <h2>Scrum</h2>
 <details>
   <summary>
