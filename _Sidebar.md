@@ -1,9 +1,10 @@
 <h2><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki">Home</a></h2>
 <h2>Project</h2>
 <ul>
- <li><a href="https://docs.google.com/spreadsheets/d/1BXd6-6DEcr9Y2j6JVQM8K2Y73hd_DItNaj21ODuhcqw/edit#gid=634499536"> 📑 피처 리스트</a></li>
- <li><a href="https://www.figma.com/file/1VLBYeqsFshhYX5wWXPIaZ/%EA%B8%B0%ED%9A%8D?node-id=32%3A2&t=RkP6y4uDrkjvE0jR-0"> 📱 와이어 프래임</li>
- <li><a href="https://docs.google.com/spreadsheets/d/1BXd6-6DEcr9Y2j6JVQM8K2Y73hd_DItNaj21ODuhcqw/edit#gid=1782495488"> 📅 간트 차트<a></li>
+ <li><a href="https://spark-tomato-1b2.notion.site/bdd3b6bb10d84a039199a7a519033c14" target='_blank'> 💡 기획&설계 공유 </a></li>
+ <li><a href="https://docs.google.com/spreadsheets/d/1BXd6-6DEcr9Y2j6JVQM8K2Y73hd_DItNaj21ODuhcqw/edit#gid=634499536" target='_blank'> 📑 피처 리스트</a></li>
+ <li><a href="https://www.figma.com/file/1VLBYeqsFshhYX5wWXPIaZ/%EA%B8%B0%ED%9A%8D?node-id=32%3A2&t=RkP6y4uDrkjvE0jR-0" target='_blank'> 📱 와이어 프래임</li>
+ <li><a href="https://docs.google.com/spreadsheets/d/1BXd6-6DEcr9Y2j6JVQM8K2Y73hd_DItNaj21ODuhcqw/edit#gid=1782495488" target='_blank'> 📅 간트 차트<a></li>
  <li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EB%8D%B0%EB%AA%A8%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C"> 🎤 데모발표 자료</a></li>
 </ul>
 
