@@ -1,5 +1,0 @@
-- ## 💡 [기획&설계 공유](https://spark-tomato-1b2.notion.site/bdd3b6bb10d84a039199a7a519033c14)
-- ## 📱 [와이어 프래임](https://www.figma.com/file/1VLBYeqsFshhYX5wWXPIaZ/%EA%B8%B0%ED%9A%8D?node-id=32%3A2&t=dNFam7ybBOR09P06-0)
-- ## 📑 [피쳐 리스트](https://docs.google.com/spreadsheets/d/1BXd6-6DEcr9Y2j6JVQM8K2Y73hd_DItNaj21ODuhcqw/edit#gid=634499536)
-- ## 📅 [간트 차트](https://docs.google.com/spreadsheets/d/1BXd6-6DEcr9Y2j6JVQM8K2Y73hd_DItNaj21ODuhcqw/edit#gid=1782495488)
-- ## 🎤 [데모발표 자료](https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EB%8D%B0%EB%AA%A8%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
