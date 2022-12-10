@@ -26,6 +26,7 @@
     <li>CameraX</li>
     <li>DiffUtil</li>
     <li>Paging</li>
+    <li><a href="https://github.com/boostcampwm-2022/android07-Puzzle/wiki/%EA%B8%B0%EC%88%A0-%EC%A1%B0%EC%82%AC#style--theme">Style&Theme</a></li>
 </details>
 <h2>Scrum</h2>
 <ul>
